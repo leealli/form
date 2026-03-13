@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Form</title>
+<style>
+    {
+    } body {
+        background-color: #F5EEDF;
+		font-family: Georgia, serif;
+	} form {
+		width: 600px;
+        min-height: 600px;
+        padding: 24px;
+        background: pink;
+        margin: 36px auto;
+        border: 1px;
+        box-shadow: 2px 3px 6px #A87B83;
+        border-radius: 18px;
+	} input[type="submit"] {
+  		background-color: whitesmoke;
+  		color: black;
+  		padding: 10px 20px;
+  		border: none;
+  		border-radius: 5px;
+  		font-size: 16px;
+  		cursor: pointer;
+	}
+</style>
+</head>
+
+<body>
+<form action="" method="post">
+
+   <!-- Personal Info -->
+  <fieldset>
+    <legend>Personal Information</legend>
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label for="email">Email:</label>
+    <input type="text" id="email" name="email"><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message"></textarea>
+  </fieldset>
+
+  <br>
+
+  <!-- Preferred Contact Method -->
+  <fieldset>
+    <legend>Preferred Contact Method</legend>
+
+    <input type="radio" id="email-contact" name="contact" value="email">
+    <label for="email-contact">Email</label><br>
+
+    <input type="radio" id="phone-contact" name="contact" value="phone">
+    <label for="phone-contact">Phone</label><br>
+
+    <input type="radio" id="no-preference" name="contact" value="none">
+    <label for="no-preference">No Preference</label>
+  </fieldset>
+
+  <br>
+
+  <!-- Reason for Contact -->
+  <fieldset>
+    <legend>Reason for Contact</legend>
+
+    <input type="checkbox" id="question" name="reason" value="question">
+    <label for="question">General Question</label><br>
+
+    <input type="checkbox" id="feedback" name="reason" value="feedback">
+    <label for="feedback">Feedback</label><br>
+
+    <input type="checkbox" id="collaboration" name="reason" value="collaboration">
+    <label for="collaboration">Collaboration</label>
+  </fieldset>
+
+  <br>
+
+  <!-- Location -->
+  <fieldset>
+    <legend>Location</legend>
+
+    <label for="country">Country:</label>
+    <select id="country" name="country">
+      <option value="usa">United States</option>
+      <option value="canada">Canada</option>
+      <option value="uk">United Kingdom</option>
+    </select>
+  </fieldset>
+
+  <br>
+
+  <!-- Submit -->
+  <input type="submit" value="Submit">
+
+</form>
+</body>
+</html>
